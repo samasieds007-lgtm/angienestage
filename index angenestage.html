@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Angienestage | Dresses</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background: #EAF3FC;
+      color: #12263F;
+    }
+    header {
+      background: linear-gradient(135deg, #0B3D91, #2F80ED);
+      color: white;
+      text-align: center;
+      padding: 70px 20px;
+    }
+    header h1 {
+      font-family: "Playfair Display", serif;
+      font-size: clamp(2.5rem, 9vw, 4.5rem);
+      margin: 0;
+    }
+    header p {
+      margin-top: 12px;
+      font-size: 1.1rem;
+      opacity: 0.9;
+    }
+    main {
+      max-width: 1000px;
+      margin: -30px auto 60px;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 28px;
+    }
+    .dress {
+      background: white;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(11, 61, 145, 0.18);
+      transition: transform 0.2s;
+    }
+    .dress:hover { transform: translateY(-6px); }
+    .photo {
+      aspect-ratio: 3 / 4;
+      background: #CFE2F7;
+    }
+    .photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .info { padding: 18px; }
+    .info h2 { margin: 0 0 6px; font-size: 1.25rem; }
+    .info p { margin: 4px 0; color: #4A5C73; }
+    .price { font-weight: 600; font-size: 1.2rem; color: #0B3D91 !important; }
+    .order {
+      display: block;
+      margin-top: 14px;
+      padding: 12px;
+      background: #F5B82E;
+      color: #12263F;
+      text-align: center;
+      text-decoration: none;
+      font-weight: 600;
+      border-radius: 10px;
+    }
+    .order:hover { background: #FFCB4D; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Angienestage</h1>
+    <p>Beautiful dresses. Tap to order on WhatsApp.</p>
+  </header>
+
+  <main>
+    <article class="dress">
+      <div class="photo">
+        <img src="images/dress1.jpg" alt="yellow Jersey" onerror="this.remove()">
+      </div>
+      <div class="info">
+        <h2>Jersey</h2>
+        <p>Sizes S</p>
+        <p class="price">GH₵150</p>
+        <a class="order" href="https://wa.me/2330592060962?text=Hi!%20I'd%20like%20to%20order%20the%20Red%20Evening%20Dress.">Order on WhatsApp</a>
+      </div>
+    </article>
+    <article class="dress">
+      <div class="photo">
+        <img src="images/dress2.jpg" alt="Yellow Jersey" onerror="this.remove()">
+      </div>
+      <div class="info">
+        <h2>Jersey</h2>
+        <p>Sizes S, M, L</p>
+        <p class="price">GH₵150</p>
+        <a class="order" href="https://wa.me/2330592060962?text=Hi!%20I'd%20like%20to%20order%20the%20Red%20Evening%20Dress.">Order on WhatsApp</a>
+      </div>
+    </article>
+ 
+
+  </main>
+ 
+</body>
+</html>
